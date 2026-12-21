@@ -1,0 +1,27 @@
+{
+  "name": "Topla Kazan",
+  "short_name": "Topla Kazan",
+  "description": "Mahallendeki çöp alanlarını temizle, puan kazan ve karakterini özelleştir.",
+  "id": "./",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#f2f7f4",
+  "theme_color": "#0d3b2e",
+  "lang": "tr",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "maskable"
+    }
+  ]
+}

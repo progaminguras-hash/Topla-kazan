@@ -5,7 +5,14 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="description" content="Mahallendeki çöp alanlarını temizle, puan kazan ve karakterini özelleştir.">
 <meta name="theme-color" content="#0d3b2e">
+<meta name="application-name" content="Topla Kazan">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Topla Kazan">
 <title>Topla Kazan</title>
+<link rel="manifest" href="./manifest.json">
+<link rel="icon" href="./icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="./icon.svg">
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@700;800&family=Figtree:wght@400;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css">
 <style>
@@ -86,6 +93,10 @@ input{display:block;width:100%;font:inherit;padding:11px;margin:8px 0;border:1px
 <div id="toast" role="status" hidden></div>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js"></script>
 <script>
+if ("serviceWorker" in navigator) {
+  window.addEventListener("load", () => navigator.serviceWorker.register("./sw.js"));
+}
+
 const CLIENT_ID = "";         // Google OAuth istemci kimliği
 const ADMIN_PIN = "1234";     // Yalnızca demo içindir
 const ITEMS = [["🧢","Şapka",80,"hat"],["🎩","Silindir",200,"hat"],["👑","Taç",500,"hat"],["⛑️","Baret",120,"hat"],
