@@ -44,6 +44,12 @@ button:focus-visible,input:focus-visible{outline:3px solid #a9c9ff;outline-offse
 button:disabled{background:#dfe8e2;color:#91a39b;cursor:not-allowed}
 #share{width:100%;margin:12px 0 4px;background:var(--ink);box-shadow:0 10px 22px rgba(18,55,43,.16)}
 #share::before{content:"● ";color:var(--lime)}
+.qr-card{display:flex;align-items:center;gap:14px;background:rgba(255,255,255,.94);border:1px solid var(--line);border-radius:20px;padding:12px;margin:10px 0;box-shadow:0 8px 24px rgba(18,55,43,.055)}
+.qr-card img{width:92px;height:92px;border-radius:12px;background:#fff}
+.qr-card div{min-width:0}
+.qr-card b{display:block;font:800 16px "Bricolage Grotesque",sans-serif}
+.qr-card small{display:block;color:var(--mute);margin:2px 0 8px}
+.qr-card a{display:inline-flex;align-items:center;min-height:36px;padding:8px 12px;background:var(--lime);color:var(--ink);border-radius:10px;text-decoration:none;font-size:13px;font-weight:800}
 .row{position:relative;background:rgba(255,255,255,.94);border:1px solid var(--line);border-radius:20px;padding:16px;margin-top:10px;box-shadow:0 8px 24px rgba(18,55,43,.055)}
 #areas .row{padding:16px 16px 16px 20px;overflow:hidden}
 #areas .row::before{content:"";position:absolute;left:0;top:0;bottom:0;width:6px;background:#efa94a}
@@ -82,6 +88,14 @@ input{display:block;width:100%;font:inherit;padding:13px 14px;margin:8px 0;borde
 <section id="harita" class="on">
   <div id="map"></div>
   <p><button id="share">Konumumu paylaş</button></p>
+  <div class="qr-card">
+    <img src="./topla-kazan-qr.svg" alt="Topla Kazan web sitesinin QR kodu">
+    <div>
+      <b>Arkadaşlarınla paylaş</b>
+      <small>QR kodu taratıp uygulamayı aç</small>
+      <a href="./topla-kazan-qr.png" download="Topla-Kazan-QR.png">QR kodunu indir</a>
+    </div>
+  </div>
   <div id="areas"></div>
 </section>
 
